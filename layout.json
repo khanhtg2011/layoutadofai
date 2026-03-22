@@ -1,0 +1,89 @@
+{
+  "Width": 200,
+  "Height": 110,
+  "Version": 2,
+
+  "Elements": [
+    {
+      "__type": "KeyboardKey",
+      "Id": 0,
+      "Boundaries": [{"X":9,"Y":9},{"X":53,"Y":9},{"X":53,"Y":53},{"X":9,"Y":53}],
+      "KeyCodes": [81],
+      "Text": "Q",
+      "ShiftText": "Q",
+      "TextPosition": {"X":31,"Y":31},
+      "ChangeOnCaps": false
+    },
+    {
+      "__type": "KeyboardKey",
+      "Id": 1,
+      "Boundaries": [{"X":54,"Y":9},{"X":98,"Y":9},{"X":98,"Y":53},{"X":54,"Y":53}],
+      "KeyCodes": [87],
+      "Text": "W",
+      "ShiftText": "W",
+      "TextPosition": {"X":76,"Y":31},
+      "ChangeOnCaps": false
+    },
+    {
+      "__type": "KeyboardKey",
+      "Id": 2,
+      "Boundaries": [{"X":99,"Y":9},{"X":143,"Y":9},{"X":143,"Y":53},{"X":99,"Y":53}],
+      "KeyCodes": [69],
+      "Text": "E",
+      "ShiftText": "E",
+      "TextPosition": {"X":121,"Y":31},
+      "ChangeOnCaps": false
+    },
+    {
+      "__type": "KeyboardKey",
+      "Id": 3,
+      "Boundaries": [{"X":144,"Y":9},{"X":188,"Y":9},{"X":188,"Y":53},{"X":144,"Y":53}],
+      "KeyCodes": [70],
+      "Text": "F",
+      "ShiftText": "F",
+      "TextPosition": {"X":166,"Y":31},
+      "ChangeOnCaps": false
+    },
+
+    {
+      "__type": "KeyboardKey",
+      "Id": 4,
+      "Boundaries": [{"X":9,"Y":54},{"X":53,"Y":54},{"X":53,"Y":98},{"X":9,"Y":98}],
+      "KeyCodes": [74],
+      "Text": "J",
+      "ShiftText": "J",
+      "TextPosition": {"X":31,"Y":76},
+      "ChangeOnCaps": false
+    },
+    {
+      "__type": "KeyboardKey",
+      "Id": 5,
+      "Boundaries": [{"X":54,"Y":54},{"X":98,"Y":54},{"X":98,"Y":98},{"X":54,"Y":98}],
+      "KeyCodes": [73],
+      "Text": "I",
+      "ShiftText": "I",
+      "TextPosition": {"X":76,"Y":76},
+      "ChangeOnCaps": false
+    },
+    {
+      "__type": "KeyboardKey",
+      "Id": 6,
+      "Boundaries": [{"X":99,"Y":54},{"X":143,"Y":54},{"X":143,"Y":98},{"X":99,"Y":98}],
+      "KeyCodes": [79],
+      "Text": "O",
+      "ShiftText": "O",
+      "TextPosition": {"X":121,"Y":76},
+      "ChangeOnCaps": false
+    },
+    {
+      "__type": "KeyboardKey",
+      "Id": 7,
+      "Boundaries": [{"X":144,"Y":54},{"X":188,"Y":54},{"X":188,"Y":98},{"X":144,"Y":98}],
+      "KeyCodes": [80],
+      "Text": "P",
+      "ShiftText": "P",
+      "TextPosition": {"X":166,"Y":76},
+      "ChangeOnCaps": false
+    }
+  ]
+}
